@@ -1,6 +1,6 @@
-# Portfólio — lucastrombinibatista.github.io
+# Portfólio — lusqdev.tech
 
-Meu site pessoal: portfólio, experiência, stack e atividade no GitHub. **https://lucastrombinibatista.github.io/**
+Meu site pessoal: portfólio, experiência, stack e atividade no GitHub. **https://www.lusqdev.tech/** (também em https://lucastrombinibatista.github.io/)
 
 ## O que tem
 
@@ -33,4 +33,4 @@ data/github.json            estatísticas geradas pelo workflow
 .github/workflows/          atualização diária
 ```
 
-> Código do site hospedado via GitHub Pages. O conteúdo dos projetos fica nos repositórios linkados.
+> Código do site. A versão pública fica em https://www.lusqdev.tech/ e uma cópia no GitHub Pages. O conteúdo dos projetos fica nos repositórios linkados.
